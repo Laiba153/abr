@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Colors -->
+    <color name="primary">#1E88E5</color>
+    <color name="primary_dark">#1565C0</color>
+    <color name="primary_light">#64B5F6</color>
+    <color name="on_primary">#FFFFFF</color>
+    
+    <!-- Secondary Colors -->
+    <color name="secondary">#43A047</color>
+    <color name="secondary_dark">#2E7D32</color>
+    <color name="on_secondary">#FFFFFF</color>
+    
+    <!-- Background Colors -->
+    <color name="background">#FAFAFA</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="surface_variant">#E3F2FD</color>
+    
+    <!-- Text Colors -->
+    <color name="on_background">#212121</color>
+    <color name="on_surface">#212121</color>
+    <color name="on_surface_variant">#757575</color>
+    
+    <!-- Status Colors -->
+    <color name="success">#4CAF50</color>
+    <color name="warning">#FF9800</color>
+    <color name="error">#F44336</color>
+    <color name="info">#2196F3</color>
+    
+    <!-- Metric Colors -->
+    <color name="metric_green">#00C853</color>
+    <color name="metric_yellow">#FFD600</color>
+    <color name="metric_orange">#FF9100</color>
+    <color name="metric_red">#FF1744</color>
+    
+    <!-- Algorithm Colors (for charts) -->
+    <color name="algo_llama">#1E88E5</color>
+    <color name="algo_lol_plus">#43A047</color>
+    <color name="algo_l2a">#FB8C00</color>
+    <color name="algo_fast_abr">#8E24AA</color>
+    <color name="algo_bola">#E53935</color>
+    <color name="algo_stallion">#00ACC1</color>
+</resources>

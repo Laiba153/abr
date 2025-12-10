@@ -1,0 +1,175 @@
+I need you to upgrade my current app. Right now, the app only runs the Llama ABR algorithm and checks a streaming link with low latency, but it does not use any database or perform any comparative testing.
+
+Now I want the app to fully support multiple ABR algorithms and generate a complete comparison for each video.
+
+Required Upgrade
+
+Add full ABR comparison
+Implement the following algorithms along with Llama:
+
+LOL+
+
+L2A
+
+FastABR
+
+BOLA
+
+Stallion
+The app must test each provided video (e.g., Tears of Steel) on all algorithms one by one and generate QoE + resource usage comparison.
+
+Use the dataset + database I will provide
+Load all parameters from my existing dataset/database and integrate the new parameters I designed for my research. 
+The previous research work for this project used the following tools and methods:
+NS-3 (network simulation), BigBuckBunny (reference video), x264 (encoding), MP4Box (DASH packaging), FFmpeg (quality metrics), and the ITU P.1203 QoE model.
+Based on these techniques, I now need the current app to be upgraded into a complete mobile ABR evaluation system.
+What the upgraded app must do
+
+Multi-Algorithm ABR Testing
+The app currently only runs Llama. I now need full support for the following algorithms:
+
+LOL+
+
+L2A
+
+FastABR
+
+BOLA
+
+Stallion
+
+Llama (already implemented)
+
+Each video (e.g., Tears of Steel, BigBuckBunny) must be tested across all algorithms, one by one.
+
+Use the Dataset + Database I will provide
+The app must load all existing parameters from my dataset, including the new parameters I designed for my research.
+
+Metrics to Calculate for Every Algorithm
+QoE Metrics:
+
+Video quality (VMAF / SSIM / PSNR)
+
+Quality variability
+
+Rebuffer ratio
+
+Stall duration
+
+Average live latency
+
+ITU P.1203 MOS score
+
+Resource Usage:
+
+CPU consumption
+
+RAM usage
+
+Battery drain
+
+Storage usage during segment downloads
+
+Custom research parameters:
+
+Include all new parameters I will provide.
+
+Mobile-Optimized Implementation
+Since this system runs on mobile, the implementation should follow these principles:
+
+Lightweight throughput and decision calculations
+
+Use sliding windows instead of heavy histories
+
+Avoid writing raw traces to disk
+
+Run heavy logic on background threads
+
+Adjust sampling based on device CPU/RAM load
+
+Use mobile-friendly libraries or Python modules (via API/JNI)
+
+Network Behavior Simulation
+The original research used NS-3, so the app must:
+
+Test algorithms under variable network conditions
+
+Capture throughput drops, delays, and Wi-Fi / cellular differences
+
+Measure how each algorithm adapts under instability
+
+Video Encoding & Packaging Considerations
+Previous tools (x264, MP4Box, FFmpeg) indicate that algorithm performance depends on:
+
+bitrate ladders
+
+segment durations
+
+encoding profiles
+The app must reflect these conditions while testing and evaluating each algorithm.
+
+Final Output of the App
+After running all algorithms on the given video:
+
+Provide a full comparison of QoE metrics
+
+Compare CPU, RAM, battery, and storage usage
+
+Identify weak points in Llama
+
+Show which algorithm performs best overall
+
+Show best performer under low-latency constraints
+
+Mobile-Focused Implementation
+Because this is a mobile ABR tester, please implement algorithms in a way that reduces mobile overhead:
+
+Lightweight throughput calculations (cache results, small sliding windows)
+
+Avoid heavy histories, raw trace saving, or large buffers
+
+Offload heavy processing to background threads
+
+Adjust sampling based on device CPU/RAM load
+
+Use mobile-friendly libraries or Python APIs (JNI, C++, PyTorch Lite, etc.)
+
+Practical mobile resource measurement
+Integrate tools to measure:
+
+CPU %
+
+RAM use
+
+Battery usage
+
+Network type influence (Wi-Fi vs cellular)
+
+Algorithm comparison output
+After testing each video on all algorithms, the app must:
+
+Compare all QoE metrics
+
+Compare CPU, RAM, battery, storage usage
+
+Identify Llama’s lagging points
+
+Identify which algorithm performs best overall and in which conditions
+
+General optimization path
+
+Build prototype for each algorithm
+
+Profile CPU/RAM/battery
+
+Optimize calculations (native modules if required)
+
+Ensure low-latency streaming on mobile
+
+Gradually test on high-end → low-end devices
+
+https://github.com/itu-p1203/itu-p1203
+
+Develop an android app based on kotlin and jetpack compose
+
+

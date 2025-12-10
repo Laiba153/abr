@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    QoE ABR Evaluator - Android Application for ABR Algorithm Comparison
+    AndroidManifest.xml - Application configuration and permissions
+-->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Network permissions for streaming -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
+    
+    <!-- Battery monitoring -->
+    <uses-permission android:name="android.permission.BATTERY_STATS" 
+        tools:ignore="ProtectedPermissions" />
+    
+    <!-- Storage permissions for logging and export -->
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE"
+        android:maxSdkVersion="28"
+        tools:ignore="ScopedStorage" />
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE"
+        android:maxSdkVersion="32" />
+    
+    <!-- Foreground service for long-running tests -->
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK" />
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@drawable/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@drawable/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.QoEABREvaluator"
+        android:usesCleartextTraffic="true"
+        android:largeHeap="true"
+        tools:targetApi="34">
+        
+        <!-- Main Activity - Home Screen with Algorithm Selection -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:label="@string/app_name"
+            android:theme="@style/Theme.QoEABREvaluator">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- Player Activity - Video Player with QoE Metrics -->
+        <activity
+            android:name=".ui.screens.PlayerActivity"
+            android:exported="false"
+            android:configChanges="orientation|screenSize|keyboardHidden"
+            android:theme="@style/Theme.QoEABREvaluator" />
+
+        <!-- Algorithm Test Activity - Run Tests on All Algorithms -->
+        <activity
+            android:name=".ui.screens.AlgorithmTestActivity"
+            android:exported="false"
+            android:theme="@style/Theme.QoEABREvaluator" />
+
+        <!-- Comparison Dashboard Activity - View Results -->
+        <activity
+            android:name=".ui.screens.ComparisonDashboardActivity"
+            android:exported="false"
+            android:theme="@style/Theme.QoEABREvaluator" />
+
+        <!-- Logs Activity - Display Session Logs -->
+        <activity
+            android:name=".ui.screens.LogsActivity"
+            android:exported="false"
+            android:theme="@style/Theme.QoEABREvaluator" />
+
+        <!-- Settings Activity - Configuration -->
+        <activity
+            android:name=".ui.screens.SettingsActivity"
+            android:exported="false"
+            android:theme="@style/Theme.QoEABREvaluator" />
+
+    </application>
+
+</manifest>

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    QoE Live Player - Color Resources
+    Defines the color palette used throughout the application
+-->
+<resources>
+    <!-- Primary Colors -->
+    <color name="primary_blue">#FF1976D2</color>
+    <color name="primary_blue_light">#FF42A5F5</color>
+    <color name="primary_blue_dark">#FF0D47A1</color>
+    
+    <!-- Secondary Colors -->
+    <color name="secondary_teal">#FF00BCD4</color>
+    <color name="secondary_teal_light">#FF4DD0E1</color>
+    <color name="secondary_teal_dark">#FF0097A7</color>
+    
+    <!-- Background Colors -->
+    <color name="background_light">#FFF5F5F5</color>
+    <color name="background_dark">#FF121212</color>
+    <color name="surface_light">#FFFFFFFF</color>
+    <color name="surface_dark">#FF1E1E1E</color>
+    
+    <!-- Text Colors -->
+    <color name="text_primary">#FF212121</color>
+    <color name="text_secondary">#FF757575</color>
+    <color name="text_on_primary">#FFFFFFFF</color>
+    
+    <!-- Status Colors -->
+    <color name="metric_green">#FF4CAF50</color>
+    <color name="metric_yellow">#FFFFEB3B</color>
+    <color name="metric_red">#FFF44336</color>
+    <color name="metric_blue">#FF2196F3</color>
+    
+    <!-- Standard Colors -->
+    <color name="white">#FFFFFFFF</color>
+    <color name="black">#FF000000</color>
+</resources>

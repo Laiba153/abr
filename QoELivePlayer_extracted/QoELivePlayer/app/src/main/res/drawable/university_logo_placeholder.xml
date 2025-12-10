@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    QoE Live Player - University Logo Placeholder
+    Replace this with your actual university logo
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+    
+    <!-- Circular Background -->
+    <path
+        android:fillColor="#1976D2"
+        android:pathData="M60,60m-55,0a55,55 0,1 1,110 0a55,55 0,1 1,-110 0"/>
+    
+    <!-- Graduation Cap Base -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M60,35L20,55L60,75L100,55Z"/>
+    
+    <!-- Graduation Cap Top -->
+    <path
+        android:fillColor="#E3F2FD"
+        android:pathData="M60,35L60,25L40,40L60,35Z"/>
+    
+    <!-- Tassel -->
+    <path
+        android:fillColor="#FFC107"
+        android:pathData="M95,55L95,70L90,75L95,55Z"/>
+    
+    <!-- Book/Base -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M35,65L35,85L85,85L85,65L60,78Z"/>
+    
+    <!-- Inner Circle Accent -->
+    <path
+        android:fillColor="#0D47A1"
+        android:fillAlpha="0.3"
+        android:pathData="M60,60m-45,0a45,45 0,1 1,90 0a45,45 0,1 1,-90 0"/>
+</vector>

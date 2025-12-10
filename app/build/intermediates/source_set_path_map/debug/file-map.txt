@@ -1,0 +1,63 @@
+com.qoeplayer.app-lifecycle-viewmodel-2.6.2-0 C:\Users\Laiba\.gradle\caches\8.10\transforms\0a97cdb052a18512f3e257916e4b422f\transformed\lifecycle-viewmodel-2.6.2\res
+com.qoeplayer.app-core-ktx-1.12.0-1 C:\Users\Laiba\.gradle\caches\8.10\transforms\0b0019e9a17db2099f87797049f35b48\transformed\core-ktx-1.12.0\res
+com.qoeplayer.app-material-icons-extended-release-2 C:\Users\Laiba\.gradle\caches\8.10\transforms\0b0975937bf7b2caaf4bfc8f84a4e3f1\transformed\material-icons-extended-release\res
+com.qoeplayer.app-datastore-preferences-1.0.0-3 C:\Users\Laiba\.gradle\caches\8.10\transforms\119e0df37ae055b697cc9bb6b7b5d203\transformed\datastore-preferences-1.0.0\res
+com.qoeplayer.app-core-1.12.0-4 C:\Users\Laiba\.gradle\caches\8.10\transforms\180dc87891050a37ca32a8c12bc1df93\transformed\core-1.12.0\res
+com.qoeplayer.app-material-ripple-release-5 C:\Users\Laiba\.gradle\caches\8.10\transforms\1afad378ca3685f4f334482aa7e5ad09\transformed\material-ripple-release\res
+com.qoeplayer.app-core-runtime-2.2.0-6 C:\Users\Laiba\.gradle\caches\8.10\transforms\1ea3bc651fb6b9973c0668336d5ea74d\transformed\core-runtime-2.2.0\res
+com.qoeplayer.app-material3-1.1.2-7 C:\Users\Laiba\.gradle\caches\8.10\transforms\1eda42476d0a6039e2a157af0f489047\transformed\material3-1.1.2\res
+com.qoeplayer.app-media3-exoplayer-1.2.0-8 C:\Users\Laiba\.gradle\caches\8.10\transforms\1f1b5cbfa41c6e920f4ecca1ae5c7dec\transformed\media3-exoplayer-1.2.0\res
+com.qoeplayer.app-annotation-experimental-1.3.1-9 C:\Users\Laiba\.gradle\caches\8.10\transforms\1fb0f073d3c8ac570e0ddc3c2f5a21a4\transformed\annotation-experimental-1.3.1\res
+com.qoeplayer.app-emoji2-1.4.0-10 C:\Users\Laiba\.gradle\caches\8.10\transforms\22888c4f72b4638732527f1a80d59f12\transformed\emoji2-1.4.0\res
+com.qoeplayer.app-foundation-release-11 C:\Users\Laiba\.gradle\caches\8.10\transforms\22a5eed9efa4dc950d27df7999eb6ae3\transformed\foundation-release\res
+com.qoeplayer.app-room-ktx-2.6.0-12 C:\Users\Laiba\.gradle\caches\8.10\transforms\2c6a4936a4c3dd04d38793a9dc437803\transformed\room-ktx-2.6.0\res
+com.qoeplayer.app-ui-util-release-13 C:\Users\Laiba\.gradle\caches\8.10\transforms\3652446425662591ba83b6233bcfa054\transformed\ui-util-release\res
+com.qoeplayer.app-animation-core-release-14 C:\Users\Laiba\.gradle\caches\8.10\transforms\3ae28a97d33064cc0a7e823ba603380d\transformed\animation-core-release\res
+com.qoeplayer.app-lifecycle-process-2.6.2-15 C:\Users\Laiba\.gradle\caches\8.10\transforms\3ced7187cf09f18734f41e64cf68d765\transformed\lifecycle-process-2.6.2\res
+com.qoeplayer.app-lifecycle-viewmodel-compose-2.6.2-16 C:\Users\Laiba\.gradle\caches\8.10\transforms\3eaa0a30fdb9022dff8a77f5fb707ef3\transformed\lifecycle-viewmodel-compose-2.6.2\res
+com.qoeplayer.app-ui-geometry-release-17 C:\Users\Laiba\.gradle\caches\8.10\transforms\40a6a1737f9d938b1aa2a95327d1a42d\transformed\ui-geometry-release\res
+com.qoeplayer.app-lifecycle-runtime-2.6.2-18 C:\Users\Laiba\.gradle\caches\8.10\transforms\442b4bd0076c37cdbb33cfe95629ed13\transformed\lifecycle-runtime-2.6.2\res
+com.qoeplayer.app-sqlite-2.4.0-19 C:\Users\Laiba\.gradle\caches\8.10\transforms\4dbd0168346de212dcbfcad42bd61618\transformed\sqlite-2.4.0\res
+com.qoeplayer.app-activity-ktx-1.8.1-20 C:\Users\Laiba\.gradle\caches\8.10\transforms\59fef3795eed8d5dbc62b8e007e118a6\transformed\activity-ktx-1.8.1\res
+com.qoeplayer.app-lifecycle-viewmodel-savedstate-2.6.2-21 C:\Users\Laiba\.gradle\caches\8.10\transforms\5ae284daae6465440ad0b5e336fa40e2\transformed\lifecycle-viewmodel-savedstate-2.6.2\res
+com.qoeplayer.app-runtime-saveable-release-22 C:\Users\Laiba\.gradle\caches\8.10\transforms\5b8a62fea598d0405e2d62de619d3740\transformed\runtime-saveable-release\res
+com.qoeplayer.app-recyclerview-1.3.0-23 C:\Users\Laiba\.gradle\caches\8.10\transforms\5eb6367748013f06836eaeff82bc1560\transformed\recyclerview-1.3.0\res
+com.qoeplayer.app-animation-release-24 C:\Users\Laiba\.gradle\caches\8.10\transforms\62349afbdf950720f52d84b7527305ce\transformed\animation-release\res
+com.qoeplayer.app-activity-1.8.1-25 C:\Users\Laiba\.gradle\caches\8.10\transforms\63afe69e59ada7295f908b34db0c5c5e\transformed\activity-1.8.1\res
+com.qoeplayer.app-ui-tooling-release-26 C:\Users\Laiba\.gradle\caches\8.10\transforms\67a7a51aa3a07717662730c0a1494bf0\transformed\ui-tooling-release\res
+com.qoeplayer.app-startup-runtime-1.1.1-27 C:\Users\Laiba\.gradle\caches\8.10\transforms\680d29aaf67bba25909de191580bc604\transformed\startup-runtime-1.1.1\res
+com.qoeplayer.app-profileinstaller-1.3.0-28 C:\Users\Laiba\.gradle\caches\8.10\transforms\68e21ef458b284329d383aefd5790073\transformed\profileinstaller-1.3.0\res
+com.qoeplayer.app-navigation-runtime-ktx-2.7.5-29 C:\Users\Laiba\.gradle\caches\8.10\transforms\6c5d6ec60dd4296c2dedb3d3ad25a25c\transformed\navigation-runtime-ktx-2.7.5\res
+com.qoeplayer.app-navigation-common-2.7.5-30 C:\Users\Laiba\.gradle\caches\8.10\transforms\7156e1ba1c8ebb77f1939665d9c696fe\transformed\navigation-common-2.7.5\res
+com.qoeplayer.app-ui-text-release-31 C:\Users\Laiba\.gradle\caches\8.10\transforms\72eb7c854f4849e456b4dbd4db555866\transformed\ui-text-release\res
+com.qoeplayer.app-ui-tooling-preview-release-32 C:\Users\Laiba\.gradle\caches\8.10\transforms\73460475221e8219d459da3353991fe7\transformed\ui-tooling-preview-release\res
+com.qoeplayer.app-savedstate-ktx-1.2.1-33 C:\Users\Laiba\.gradle\caches\8.10\transforms\7f5062bba85aeecb440a7b5c6fb40abe\transformed\savedstate-ktx-1.2.1\res
+com.qoeplayer.app-material-release-34 C:\Users\Laiba\.gradle\caches\8.10\transforms\87dbd1489665d87fd16a5d6bec8578a6\transformed\material-release\res
+com.qoeplayer.app-lifecycle-runtime-ktx-2.6.2-35 C:\Users\Laiba\.gradle\caches\8.10\transforms\8c011e58caf80d5f2e348ffafd36e084\transformed\lifecycle-runtime-ktx-2.6.2\res
+com.qoeplayer.app-savedstate-1.2.1-36 C:\Users\Laiba\.gradle\caches\8.10\transforms\924591e31377461198686dd77b4930d1\transformed\savedstate-1.2.1\res
+com.qoeplayer.app-media-1.6.0-37 C:\Users\Laiba\.gradle\caches\8.10\transforms\92c91990194a9ad42fcfe8c02589e660\transformed\media-1.6.0\res
+com.qoeplayer.app-room-runtime-2.6.0-38 C:\Users\Laiba\.gradle\caches\8.10\transforms\93cb0210adbad48c87bae0a7972d923f\transformed\room-runtime-2.6.0\res
+com.qoeplayer.app-ui-graphics-release-39 C:\Users\Laiba\.gradle\caches\8.10\transforms\a857182385dde3a0ad64abefa568a797\transformed\ui-graphics-release\res
+com.qoeplayer.app-runtime-release-40 C:\Users\Laiba\.gradle\caches\8.10\transforms\b725a56b84e02c165aa4e481c1f3f3b3\transformed\runtime-release\res
+com.qoeplayer.app-customview-poolingcontainer-1.0.0-41 C:\Users\Laiba\.gradle\caches\8.10\transforms\b7a9eec2d589664fe5e3f2f556cbaebb\transformed\customview-poolingcontainer-1.0.0\res
+com.qoeplayer.app-sqlite-framework-2.4.0-42 C:\Users\Laiba\.gradle\caches\8.10\transforms\bdf9ea8bcfad3fdcfb1656ebcce5549b\transformed\sqlite-framework-2.4.0\res
+com.qoeplayer.app-foundation-layout-release-43 C:\Users\Laiba\.gradle\caches\8.10\transforms\c190245f7ec8a2ad3e9e689167a90c19\transformed\foundation-layout-release\res
+com.qoeplayer.app-lifecycle-viewmodel-ktx-2.6.2-44 C:\Users\Laiba\.gradle\caches\8.10\transforms\c4743b42f465f1444aae00bdd29371ab\transformed\lifecycle-viewmodel-ktx-2.6.2\res
+com.qoeplayer.app-activity-compose-1.8.1-45 C:\Users\Laiba\.gradle\caches\8.10\transforms\c69e2b16ebee2af36e13af07bfe46ba1\transformed\activity-compose-1.8.1\res
+com.qoeplayer.app-ui-release-46 C:\Users\Laiba\.gradle\caches\8.10\transforms\c7dc5af1a4d523c94fd6d1e7a2f6325b\transformed\ui-release\res
+com.qoeplayer.app-ui-tooling-data-release-47 C:\Users\Laiba\.gradle\caches\8.10\transforms\ccf06c45b324391aecf28ac0439d27b5\transformed\ui-tooling-data-release\res
+com.qoeplayer.app-media3-ui-1.2.0-48 C:\Users\Laiba\.gradle\caches\8.10\transforms\cf22c514b9782d33cc39a1ea03902c01\transformed\media3-ui-1.2.0\res
+com.qoeplayer.app-datastore-1.0.0-49 C:\Users\Laiba\.gradle\caches\8.10\transforms\d13a8fb35f69bb83f5dac6f969b05739\transformed\datastore-1.0.0\res
+com.qoeplayer.app-navigation-compose-2.7.5-50 C:\Users\Laiba\.gradle\caches\8.10\transforms\d2416a884c2fb1adf794f42262a38b0e\transformed\navigation-compose-2.7.5\res
+com.qoeplayer.app-lifecycle-livedata-core-2.6.2-51 C:\Users\Laiba\.gradle\caches\8.10\transforms\d6cb5b1003f3110d3a50a08209118c90\transformed\lifecycle-livedata-core-2.6.2\res
+com.qoeplayer.app-navigation-common-ktx-2.7.5-52 C:\Users\Laiba\.gradle\caches\8.10\transforms\db808518adca381fcb80da5655c5d9c1\transformed\navigation-common-ktx-2.7.5\res
+com.qoeplayer.app-ui-unit-release-53 C:\Users\Laiba\.gradle\caches\8.10\transforms\dee0785581a369249094f2d272c12d0e\transformed\ui-unit-release\res
+com.qoeplayer.app-navigation-runtime-2.7.5-54 C:\Users\Laiba\.gradle\caches\8.10\transforms\f47c6bc2afb13f8320067b44313c6305\transformed\navigation-runtime-2.7.5\res
+com.qoeplayer.app-ui-test-manifest-1.5.4-55 C:\Users\Laiba\.gradle\caches\8.10\transforms\f82ac7ab248603aee134daed51fa17e5\transformed\ui-test-manifest-1.5.4\res
+com.qoeplayer.app-material-icons-core-release-56 C:\Users\Laiba\.gradle\caches\8.10\transforms\fdb008a13ca1b8ed82e412ad8f190a96\transformed\material-icons-core-release\res
+com.qoeplayer.app-resValues-57 C:\Users\Laiba\Desktop\research paper\PlayerDatabaseUpgrade\PlayerDatabaseUpgrade\app\build\generated\res\resValues\debug
+com.qoeplayer.app-packageDebugResources-58 C:\Users\Laiba\Desktop\research paper\PlayerDatabaseUpgrade\PlayerDatabaseUpgrade\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+com.qoeplayer.app-packageDebugResources-59 C:\Users\Laiba\Desktop\research paper\PlayerDatabaseUpgrade\PlayerDatabaseUpgrade\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+com.qoeplayer.app-merged_res-60 C:\Users\Laiba\Desktop\research paper\PlayerDatabaseUpgrade\PlayerDatabaseUpgrade\app\build\intermediates\merged_res\debug
+com.qoeplayer.app-debug-61 C:\Users\Laiba\Desktop\research paper\PlayerDatabaseUpgrade\PlayerDatabaseUpgrade\app\src\debug\res
+com.qoeplayer.app-main-62 C:\Users\Laiba\Desktop\research paper\PlayerDatabaseUpgrade\PlayerDatabaseUpgrade\app\src\main\res

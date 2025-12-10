@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    QoE Live Player - String Resources
+    All user-visible strings for internationalization support
+-->
+<resources>
+    <string name="app_name">QoE Live Player</string>
+    
+    <!-- Main Screen -->
+    <string name="header_title">QoE Mobile Streaming Test App</string>
+    <string name="url_input_label">Stream URL</string>
+    <string name="url_input_hint">Enter HLS (.m3u8) or DASH (.mpd) URL</string>
+    <string name="btn_start_streaming">Start Streaming</string>
+    <string name="btn_view_logs">View Session Logs</string>
+    
+    <!-- Player Screen -->
+    <string name="player_title">QoE Player</string>
+    <string name="status_live">Live</string>
+    <string name="status_buffering">Buffering</string>
+    <string name="status_stopped">Stopped</string>
+    
+    <!-- Metrics Labels -->
+    <string name="metric_bitrate">Current Bitrate</string>
+    <string name="metric_resolution">Resolution</string>
+    <string name="metric_buffer">Buffer Duration</string>
+    <string name="metric_dropped_frames">Dropped Frames</string>
+    <string name="metric_battery">Battery Level</string>
+    <string name="metric_wifi">WiFi Strength</string>
+    <string name="metric_cpu">CPU Usage</string>
+    <string name="metric_memory">Memory Usage</string>
+    <string name="metric_network">Network Type</string>
+    <string name="metric_llama">LLAMA Predicted Bitrate</string>
+    <string name="metric_latency">Latency</string>
+    
+    <!-- Logs Screen -->
+    <string name="logs_title">Session Logs</string>
+    <string name="logs_empty">No Session Logs Yet</string>
+    <string name="logs_empty_hint">Start streaming a video to generate QoE metrics logs</string>
+    <string name="logs_clear_title">Clear All Logs</string>
+    <string name="logs_clear_message">Are you sure you want to delete all session logs? This action cannot be undone.</string>
+    
+    <!-- Common -->
+    <string name="btn_back">Back</string>
+    <string name="btn_refresh">Refresh</string>
+    <string name="btn_clear">Clear</string>
+    <string name="btn_cancel">Cancel</string>
+</resources>

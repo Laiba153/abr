@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    QoE Live Player - Theme Configuration
+    Light theme definition for the application
+-->
+<resources>
+    <style name="Theme.QoELivePlayer" parent="android:Theme.Material.Light.NoActionBar">
+        <!-- Status bar color -->
+        <item name="android:statusBarColor">@color/primary_blue</item>
+        <item name="android:navigationBarColor">@color/white</item>
+        
+        <!-- Window background -->
+        <item name="android:windowBackground">@color/background_light</item>
+        
+        <!-- Light status bar icons for dark status bar -->
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+</resources>

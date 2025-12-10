@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    QoE Live Player - Round App Icon (Vector Drawable)
+    Same as ic_launcher but for round icon display
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Background Circle -->
+    <path
+        android:fillColor="#1976D2"
+        android:pathData="M54,54m-50,0a50,50 0,1 1,100 0a50,50 0,1 1,-100 0"/>
+    
+    <!-- Play Button Triangle -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M42,32L42,76L78,54Z"/>
+    
+    <!-- Signal Bars (representing streaming/QoE) -->
+    <path
+        android:fillColor="#4CAF50"
+        android:pathData="M30,70L30,76L35,76L35,70Z"/>
+    <path
+        android:fillColor="#4CAF50"
+        android:pathData="M22,64L22,76L27,76L27,64Z"/>
+    <path
+        android:fillColor="#FFEB3B"
+        android:pathData="M14,58L14,76L19,76L19,58Z"/>
+</vector>

@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">QoE ABR Evaluator</string>
+    <string name="app_description">Multi-Algorithm ABR Testing &amp; Comparison</string>
+    
+    <!-- Algorithm Names -->
+    <string name="algorithm_llama">LLAMA</string>
+    <string name="algorithm_lol_plus">LOL+</string>
+    <string name="algorithm_l2a">L2A</string>
+    <string name="algorithm_fast_abr">FastABR</string>
+    <string name="algorithm_bola">BOLA</string>
+    <string name="algorithm_stallion">Stallion</string>
+    
+    <!-- Screen Titles -->
+    <string name="title_home">QoE ABR Evaluator</string>
+    <string name="title_player">QoE Player</string>
+    <string name="title_algorithm_test">Algorithm Testing</string>
+    <string name="title_comparison">Comparison Dashboard</string>
+    <string name="title_logs">Session Logs</string>
+    <string name="title_settings">Settings</string>
+    
+    <!-- Metrics Labels -->
+    <string name="metric_bitrate">Bitrate</string>
+    <string name="metric_resolution">Resolution</string>
+    <string name="metric_buffer">Buffer</string>
+    <string name="metric_dropped_frames">Dropped Frames</string>
+    <string name="metric_battery">Battery</string>
+    <string name="metric_wifi">WiFi Signal</string>
+    <string name="metric_cpu">CPU Usage</string>
+    <string name="metric_memory">Memory</string>
+    <string name="metric_network">Network Type</string>
+    <string name="metric_latency">Latency</string>
+    <string name="metric_vmaf">VMAF Score</string>
+    <string name="metric_ssim">SSIM</string>
+    <string name="metric_psnr">PSNR</string>
+    <string name="metric_mos">MOS Score</string>
+    <string name="metric_rebuffer_ratio">Rebuffer Ratio</string>
+    <string name="metric_stall_duration">Stall Duration</string>
+    <string name="metric_quality_variability">Quality Variability</string>
+    
+    <!-- Buttons -->
+    <string name="btn_start_streaming">Start Streaming</string>
+    <string name="btn_run_all_tests">Run All Algorithm Tests</string>
+    <string name="btn_view_comparison">View Comparison</string>
+    <string name="btn_view_logs">View Session Logs</string>
+    <string name="btn_export_results">Export Results</string>
+    <string name="btn_settings">Settings</string>
+    
+    <!-- Test Videos -->
+    <string name="video_tears_of_steel">Tears of Steel</string>
+    <string name="video_big_buck_bunny">Big Buck Bunny</string>
+    <string name="video_sintel">Sintel</string>
+    
+    <!-- Status Messages -->
+    <string name="status_testing">Testing %1$s algorithm…</string>
+    <string name="status_complete">Test Complete</string>
+    <string name="status_error">Error occurred</string>
+</resources>
